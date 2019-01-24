@@ -20,8 +20,8 @@
         },
         "platform": {
             "name": "Linux",
-            "release": "2.6.32_1-18-0-0",
-            "version": "#1 SMP Fri Jan 29 18:37:55 CST 2016",
+            "release": "xxxxxxxxxx",
+            "version": "xxxxxxxxxxxxxxxxx",
             "machine": "x86_64",
             "cpu": "12",
             "memory": "98954516",
