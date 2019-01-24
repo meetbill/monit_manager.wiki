@@ -2,7 +2,8 @@ Welcome to the monit_manager wiki!
 
 ## monit 管理工具
 
-[monit 认证实现](https://github.com/BillWang139967/monit_manager/wiki/monit_auth)
+> * [monit 认证实现](https://github.com/meetbill/monit_manager/wiki/monit_auth)
+> * [monit 状态解析](https://github.com/meetbill/monit_manager/wiki/monit_status)
 
 ### 获取信息流程
 ```
