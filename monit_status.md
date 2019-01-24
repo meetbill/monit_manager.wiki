@@ -20,7 +20,7 @@
         },
         "platform": {
             "name": "Linux",
-            "release": "**********",
+            "release": "2.6.32_1-18-0-0",
             "version": "#1 SMP Fri Jan 29 18:37:55 CST 2016",
             "machine": "x86_64",
             "cpu": "12",
@@ -40,6 +40,7 @@
                 "monitormode": "0",
                 "onreboot": "0",
                 "pendingaction": "0",
+                -----------------------当进程不在受监控状态时，不输出以下信息
                 "pid": "18339",
                 "ppid": "1",
                 "uid": "502",
