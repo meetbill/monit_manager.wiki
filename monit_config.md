@@ -1,5 +1,5 @@
 ## monit 配置
-配置变量
+### 全局配置
 > * monithome_dir    # monit 主目录
 > * monit_listenport # monit 监听端口
 ```
@@ -15,3 +15,4 @@ set httpd port ${monit_listenport} and
 include ${monithome_dir}/conf/monit.d/*.conf
 EOF
 ```
+其中进程是否受监控信息会持久化在 `statefile` 中，程序重新启动后也会读取此文件，重启 monit 进程时如果不进行重新 monitor 对应进程，则是不会再守护对应进程(因重启多次失败后变为 unmonitor 状态的进程)的 
